@@ -2,8 +2,8 @@
 
 
 ### 🚀 About Me
-- 👩🏻‍💻 문서 처리와 검색엔진, AI/컴퓨터비전 분야를 아우르며 대규모 데이터 처리와 서비스 개발을 이끌어온 개발자입니다.
-- 🤖 텍스트 처리·패턴 인식·ML 기반 문제 해결 경험을 바탕으로, 실제 동작하는 시스템을 만드는 데 집중해왔습니다.
+- 👩🏻‍💻 I am a developer who has led large-scale data processing and service development across document processing, search engines, and AI/computer vision domains.
+- 🤖 With experience in text processing, pattern recognition, and ML-based problem solving, I have focused on building systems that work in real-world environments.
 
 
 ### 🛠 Tech Stack
@@ -39,9 +39,9 @@
 </p>
 
 ### 🎯 Goals
-- 업무를 수행하며 축적해온 경험과 노하우를, 작은 기여의 형태로 공유하고자 합니다.
-- 이 저장소가 제가 경험했던 비슷한 문제를 마주한 이들에게 실질적인 도움이 되기를...
-- 문서처리쪽부터 시작합니다. 
+- I would like to share the experience and know-how I’ve accumulated through my work in the form of small contributions.
+- I hope this repository will provide practical help to those who encounter similar problems I’ve faced.
+- I will start with document processing.
 
 
 ### 📫 Contact
